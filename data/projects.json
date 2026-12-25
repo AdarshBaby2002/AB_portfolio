@@ -1,0 +1,111 @@
+{
+  "version": 1,
+  "projects": [
+    {
+      "id": "multi-tenant-erp",
+      "type": "CROSS-PLATFORM · ENTERPRISE",
+      "name": "Next-Gen Multi-Tenant ERP & HRMS Suite",
+      "description": "Multi-tenant ERP and HRMS platform for Windows, Android, iOS, and web covering inventory, warehouse/godown, sales, purchase, HRM, and e-commerce workflows.",
+      "tags": [
+        ".NET MAUI Hybrid",
+        "Blazor",
+        "ASP.NET Core Web API",
+        "Entity Framework Core",
+        "PostgreSQL"
+      ],
+      "visual": "erp",
+      "featured": true,
+      "imageUrls": [
+        {
+          "src": "images/erp1.png",
+          "alt": "ERP Dashboard overview"
+        },
+        {
+          "src": "images/erp2.png",
+          "alt": "Inventory module"
+        },
+        {
+          "src": "images/erp3.png",
+          "alt": "ERP workflow screen"
+        }
+      ],
+      "highlights": [
+        "Collaborated on a multi-tenant ERP and HRMS application for Windows, Android, iOS and web, designed to support multiple companies, branches and role-based access.",
+        "Contributed to the development of HRM, sales, purchase and e-commerce modules as part of a wider business platform.",
+        "Worked with business workflows covering inventory, warehouse/godown operations, purchasing, sales, customer orders and stock management.",
+        "Implemented and integrated ASP.NET Core Web APIs to connect the cross-platform user interface with backend business services and data.",
+        "Worked on tenant-isolated data structures, configurable business settings and access permissions across companies and branches.",
+        "Contributed through feature development, debugging, testing, deployment and ongoing maintenance in a collaborative development team."
+      ]
+    },
+    {
+      "id": "matchrizz",
+      "type": "SOCIAL · REAL-TIME",
+      "name": "Matchrizz – Real-Time Social & Dating Platform",
+      "description": "Real-time social and matching platform built with Blazor WebAssembly and ASP.NET Core, featuring live WebSocket messaging and Redis-backed sessions.",
+      "tags": [
+        ".NET 8",
+        "Blazor WebAssembly",
+        "ASP.NET Core",
+        "PostgreSQL",
+        "Redis",
+        "WebSockets"
+      ],
+      "visual": "match",
+      "featured": false,
+      "imageUrls": [],
+      "highlights": [
+        "Developed features for a real-time social and matching platform using Blazor WebAssembly and ASP.NET Core.",
+        "Implemented WebSocket-based real-time messaging and notifications to support live user communication.",
+        "Integrated Redis for caching and session-management use cases to support application responsiveness.",
+        "Developed secure RESTful API functionality and connected application features to PostgreSQL for persistent data storage."
+      ]
+    },
+    {
+      "id": "ssbhms",
+      "type": "HEALTHCARE · CROSS-PLATFORM",
+      "name": "SSBHMS – Hospital Management System",
+      "description": "Cross-platform hospital management system for Windows, Android, iOS, and web covering OPD/IPD, pharmacy, billing, electronic medical records, and OCR.",
+      "tags": [
+        ".NET MAUI Hybrid",
+        "Blazor",
+        "ASP.NET Core Web API",
+        "Entity Framework Core",
+        "PostgreSQL",
+        "SQL Server"
+      ],
+      "visual": "hospital",
+      "featured": false,
+      "imageUrls": [],
+      "highlights": [
+        "Developed a cross-platform hospital management application for Windows, Android, iOS and web using .NET MAUI Hybrid and Blazor.",
+        "Worked on hospital workflows and modules covering outpatient/inpatient services, patient management, nursing, pharmacy, billing and electronic medical records.",
+        "Built and integrated ASP.NET Core Web APIs and implemented JWT authentication with role-based access control.",
+        "Implemented WebSocket-based real-time synchronization and record-locking functionality to support concurrent users.",
+        "Integrated OCR-based text extraction and digital handwriting capabilities for prescriptions and medical records.",
+        "Worked with PostgreSQL and SQL Server data storage and query optimisation for reliable application operations."
+      ]
+    },
+    {
+      "id": "mr-burger",
+      "type": "FOOD DELIVERY · ANDROID",
+      "name": "Mr Burger – Food Delivery Management System",
+      "description": "Customer and delivery Android apps paired with a Laravel admin panel for menus, orders, live tracking, and push notifications.",
+      "tags": [
+        "Android",
+        "Laravel",
+        "RESTful APIs",
+        "Push Notifications"
+      ],
+      "visual": "burger",
+      "featured": false,
+      "imageUrls": [],
+      "highlights": [
+        "Developed Android applications for customers and delivery personnel, supported by a Laravel-based administration panel.",
+        "Implemented customer-facing ordering workflows including authentication, menu browsing, cart and online ordering.",
+        "Built administrative functionality for managing menus, orders, deliveries and customer information.",
+        "Integrated REST APIs, order tracking and push notifications to support communication between the applications and backend."
+      ]
+    }
+  ]
+}
