@@ -418,7 +418,7 @@ const FALLBACK_PROJECTS = [
     type: 'FLAGSHIP · CROSS-PLATFORM ENTERPRISE',
     name: 'Next-Gen Multi-Tenant ERP & HRMS Suite',
     description: 'Multi-tenant ERP and HRMS platform for Windows, Android, iOS, and web covering HRMS, sales, purchase, inventory, warehouse/godown, and e-commerce workflows.',
-    tags: ['C#', '.NET 8–10', 'ASP.NET Core Web API', 'Blazor', '.NET MAUI Hybrid', 'Entity Framework Core', 'PostgreSQL'],
+    tags: ['C#', '.NET', 'ASP.NET Core Web API', 'Blazor', '.NET MAUI Hybrid', 'Entity Framework Core', 'PostgreSQL'],
     visual: 'erp',
     featured: true,
     repoUrl: 'https://github.com/AdarshBaby2002',
@@ -429,7 +429,7 @@ const FALLBACK_PROJECTS = [
     ],
     architecture: [
       { layer: 'Frontend', tech: 'Blazor & .NET MAUI Hybrid (Windows, Android, iOS, Web)' },
-      { layer: 'Backend', tech: 'ASP.NET Core Web API (.NET 8–10) · Multi-Tenant Middleware · RBAC' },
+      { layer: 'Backend', tech: 'ASP.NET Core Web API (.NET) · Multi-Tenant Middleware · RBAC' },
       { layer: 'Data Access', tech: 'Entity Framework Core · Tenant-Scoped Queries' },
       { layer: 'Database', tech: 'PostgreSQL (Multi-Company & Multi-Branch Isolation)' }
     ],
@@ -469,14 +469,14 @@ const FALLBACK_PROJECTS = [
     type: 'REAL-TIME · SOCIAL PLATFORM',
     name: 'Matchrizz – Real-Time Social & Dating Platform',
     description: 'Real-time social and matching platform built with Blazor WebAssembly and ASP.NET Core, featuring live WebSocket messaging and Redis-backed sessions.',
-    tags: ['.NET 8–10', 'Blazor WebAssembly', 'ASP.NET Core', 'WebSockets', 'Redis', 'PostgreSQL'],
+    tags: ['.NET', 'Blazor WebAssembly', 'ASP.NET Core', 'WebSockets', 'Redis', 'PostgreSQL'],
     visual: 'match',
     featured: false,
     repoUrl: 'https://github.com/AdarshBaby2002',
     imageUrls: [],
     architecture: [
       { layer: 'Frontend', tech: 'Blazor WebAssembly (Interactive SPA Client)' },
-      { layer: 'Backend', tech: 'ASP.NET Core (.NET 8–10) · REST APIs · WebSockets' },
+      { layer: 'Backend', tech: 'ASP.NET Core (.NET) · REST APIs · WebSockets' },
       { layer: 'Cache & Session', tech: 'Redis (Session Management & Fast Lookups)' },
       { layer: 'Database', tech: 'PostgreSQL (Persistent User & Match Data)' }
     ],
@@ -687,7 +687,7 @@ if (modal) {
 const ARCH_BLUEPRINTS = {
   erp: {
     title: 'Multi-Tenant ERP & HRMS Workflow',
-    badge: 'C# · .NET 8–10 · POSTGRESQL',
+    badge: 'C# · .NET · POSTGRESQL',
     layers: [
       { step: '01 // CLIENT', name: 'Blazor & .NET MAUI Hybrid', desc: 'Shared UI across Windows, Android, iOS, and web.', proto: 'REST / JSON' },
       { step: '02 // API', name: 'ASP.NET Core Web API', desc: 'Tenant-scoped endpoints, JWT auth, and RBAC.', proto: 'EF CORE' },
@@ -709,10 +709,10 @@ const ARCH_BLUEPRINTS = {
   },
   matchrizz: {
     title: 'Real-Time Messaging & Session Pipeline',
-    badge: '.NET 8–10 · WEBSOCKETS · REDIS',
+    badge: '.NET · WEBSOCKETS · REDIS',
     layers: [
       { step: '01 // CLIENT', name: 'Blazor WebAssembly', desc: 'Reactive SPA client with live chat and match updates.', proto: 'WS / REST' },
-      { step: '02 // API', name: 'ASP.NET Core (.NET 8–10)', desc: 'REST APIs paired with persistent real-time sockets.', proto: 'PUB / SUB' },
+      { step: '02 // API', name: 'ASP.NET Core (.NET)', desc: 'REST APIs paired with persistent real-time sockets.', proto: 'PUB / SUB' },
       { step: '03 // CACHE', name: 'Redis', desc: 'Fast session management and presence caching.', proto: 'NPGSQL' },
       { step: '04 // DATA', name: 'PostgreSQL', desc: 'Persistent user profiles, matches, and message history.', proto: '' }
     ],

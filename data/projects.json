@@ -8,7 +8,7 @@
       "description": "Multi-tenant ERP and HRMS platform for Windows, Android, iOS, and web covering HRMS, sales, purchase, inventory, warehouse/godown, and e-commerce workflows.",
       "tags": [
         "C#",
-        ".NET 8–10",
+        ".NET",
         "ASP.NET Core Web API",
         "Blazor",
         ".NET MAUI Hybrid",
@@ -34,7 +34,7 @@
       ],
       "architecture": [
         { "layer": "Frontend", "tech": "Blazor & .NET MAUI Hybrid (Windows, Android, iOS, Web)" },
-        { "layer": "Backend", "tech": "ASP.NET Core Web API (.NET 8–10) · Multi-Tenant Middleware · RBAC" },
+        { "layer": "Backend", "tech": "ASP.NET Core Web API (.NET) · Multi-Tenant Middleware · RBAC" },
         { "layer": "Data Access", "tech": "Entity Framework Core · Tenant-Scoped Queries" },
         { "layer": "Database", "tech": "PostgreSQL (Multi-Company & Multi-Branch Isolation)" }
       ],
@@ -82,7 +82,7 @@
       "name": "Matchrizz – Real-Time Social & Dating Platform",
       "description": "Real-time social and matching platform built with Blazor WebAssembly and ASP.NET Core, featuring live WebSocket messaging and Redis-backed sessions.",
       "tags": [
-        ".NET 8–10",
+        ".NET",
         "Blazor WebAssembly",
         "ASP.NET Core",
         "WebSockets",
@@ -95,7 +95,7 @@
       "imageUrls": [],
       "architecture": [
         { "layer": "Frontend", "tech": "Blazor WebAssembly (Interactive SPA Client)" },
-        { "layer": "Backend", "tech": "ASP.NET Core (.NET 8–10) · REST APIs · WebSockets" },
+        { "layer": "Backend", "tech": "ASP.NET Core (.NET) · REST APIs · WebSockets" },
         { "layer": "Cache & Session", "tech": "Redis (Session Management & Fast Lookups)" },
         { "layer": "Database", "tech": "PostgreSQL (Persistent User & Match Data)" }
       ],
