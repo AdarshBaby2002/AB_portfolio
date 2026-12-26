@@ -243,17 +243,6 @@ body {
   overflow: hidden;
 }
 
-.hero::before {
-  content: 'PORTFOLIO / 2025—26';
-  position: absolute;
-  right: max(7.1%, calc((100% - 1120px) / 2));
-  top: 28px;
-  font: 9px var(--mono);
-  letter-spacing: 0.14em;
-  color: #74766b;
-  z-index: 1;
-}
-
 .hero-network {
   position: absolute;
   z-index: 0;
@@ -2560,12 +2549,6 @@ body {
     grid-template-columns: 1fr;
     min-height: 0;
     padding: 74px 6% 72px;
-  }
-
-  .hero::before {
-    top: 22px;
-    right: 6%;
-    font-size: 7px;
   }
 
   .hero h1 {
