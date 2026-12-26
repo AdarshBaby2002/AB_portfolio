@@ -415,40 +415,30 @@ if (copyBtn) {
 const FALLBACK_PROJECTS = [
   {
     id: 'multi-tenant-erp',
-    type: 'CROSS-PLATFORM · ENTERPRISE',
+    type: 'FLAGSHIP · CROSS-PLATFORM ENTERPRISE',
     name: 'Next-Gen Multi-Tenant ERP & HRMS Suite',
-    description: 'Multi-tenant ERP and HRMS platform for Windows, Android, iOS, and web covering inventory, warehouse/godown, sales, purchase, HRM, and e-commerce workflows.',
-    tags: ['.NET MAUI Hybrid', 'Blazor', 'ASP.NET Core Web API', 'Entity Framework Core', 'PostgreSQL'],
+    description: 'Multi-tenant ERP and HRMS platform for Windows, Android, iOS, and web covering HRMS, sales, purchase, inventory, warehouse/godown, and e-commerce workflows.',
+    tags: ['C#', 'ASP.NET Core Web API', 'Blazor', '.NET MAUI Hybrid', 'Entity Framework Core', 'PostgreSQL'],
     visual: 'erp',
     featured: true,
+    repoUrl: 'https://github.com/AdarshBaby2002',
     imageUrls: [
       { src: 'images/erp1.png', alt: 'ERP Dashboard overview' },
       { src: 'images/erp2.png', alt: 'Inventory module' },
       { src: 'images/erp3.png', alt: 'ERP workflow screen' }
     ],
+    architecture: [
+      { layer: 'Frontend', tech: 'Blazor & .NET MAUI Hybrid (Windows, Android, iOS, Web)' },
+      { layer: 'Backend', tech: 'ASP.NET Core Web API · Multi-Tenant Middleware · RBAC' },
+      { layer: 'Data Access', tech: 'Entity Framework Core · Tenant-Scoped Queries' },
+      { layer: 'Database', tech: 'PostgreSQL (Multi-Company & Multi-Branch Isolation)' }
+    ],
     highlights: [
-      'Collaborated on a multi-tenant ERP and HRMS application for Windows, Android, iOS and web, designed to support multiple companies, branches and role-based access.',
-      'Contributed to the development of HRM, sales, purchase and e-commerce modules as part of a wider business platform.',
-      'Worked with business workflows covering inventory, warehouse/godown operations, purchasing, sales, customer orders and stock management.',
-      'Implemented and integrated ASP.NET Core Web APIs to connect the cross-platform user interface with backend business services and data.',
-      'Worked on tenant-isolated data structures, configurable business settings and access permissions across companies and branches.',
-      'Contributed through feature development, debugging, testing, deployment and ongoing maintenance in a collaborative development team.'
-    ]
-  },
-  {
-    id: 'matchrizz',
-    type: 'SOCIAL · REAL-TIME',
-    name: 'Matchrizz – Real-Time Social & Dating Platform',
-    description: 'Real-time social and matching platform built with Blazor WebAssembly and ASP.NET Core, featuring live WebSocket messaging and Redis-backed sessions.',
-    tags: ['.NET 8', 'Blazor WebAssembly', 'ASP.NET Core', 'PostgreSQL', 'Redis', 'WebSockets'],
-    visual: 'match',
-    featured: false,
-    imageUrls: [],
-    highlights: [
-      'Developed features for a real-time social and matching platform using Blazor WebAssembly and ASP.NET Core.',
-      'Implemented WebSocket-based real-time messaging and notifications to support live user communication.',
-      'Integrated Redis for caching and session-management use cases to support application responsiveness.',
-      'Developed secure RESTful API functionality and connected application features to PostgreSQL for persistent data storage.'
+      'Multi-Tenant Architecture: Worked on tenant-isolated data structures, configurable business settings, and role-based access permissions across multiple companies and branches.',
+      'HRMS & E-Commerce Modules: Contributed to employee/HR workflows and e-commerce ordering flows integrated into the unified platform.',
+      'Sales, Purchase & Customer Orders: Built and maintained business logic for quoting, invoicing, purchasing, and customer order lifecycle.',
+      'Inventory & Warehouse/Godown: Implemented stock tracking, warehouse/godown operations, dispatch, and service management workflows.',
+      'REST API & Data Layer: Developed ASP.NET Core Web APIs backed by Entity Framework Core and PostgreSQL, supporting debugging, testing, and production maintenance.'
     ]
   },
   {
@@ -456,17 +446,45 @@ const FALLBACK_PROJECTS = [
     type: 'HEALTHCARE · CROSS-PLATFORM',
     name: 'SSBHMS – Hospital Management System',
     description: 'Cross-platform hospital management system for Windows, Android, iOS, and web covering OPD/IPD, pharmacy, billing, electronic medical records, and OCR.',
-    tags: ['.NET MAUI Hybrid', 'Blazor', 'ASP.NET Core Web API', 'Entity Framework Core', 'PostgreSQL', 'SQL Server'],
+    tags: ['.NET MAUI Hybrid', 'Blazor', 'ASP.NET Core Web API', 'JWT', 'PostgreSQL', 'SQL Server'],
     visual: 'hospital',
     featured: false,
+    repoUrl: 'https://github.com/AdarshBaby2002',
     imageUrls: [],
+    architecture: [
+      { layer: 'Frontend', tech: '.NET MAUI Hybrid & Blazor (Desktop, Mobile, Web)' },
+      { layer: 'Backend', tech: 'ASP.NET Core Web API · JWT + RBAC · WebSockets' },
+      { layer: 'Capabilities', tech: 'OCR Text Extraction · Digital Handwriting · Record Locking' },
+      { layer: 'Database', tech: 'PostgreSQL & Microsoft SQL Server' }
+    ],
     highlights: [
-      'Developed a cross-platform hospital management application for Windows, Android, iOS and web using .NET MAUI Hybrid and Blazor.',
-      'Worked on hospital workflows and modules covering outpatient/inpatient services, patient management, nursing, pharmacy, billing and electronic medical records.',
-      'Built and integrated ASP.NET Core Web APIs and implemented JWT authentication with role-based access control.',
-      'Implemented WebSocket-based real-time synchronization and record-locking functionality to support concurrent users.',
-      'Integrated OCR-based text extraction and digital handwriting capabilities for prescriptions and medical records.',
-      'Worked with PostgreSQL and SQL Server data storage and query optimisation for reliable application operations.'
+      'Built a cross-platform hospital management application for Windows, Android, iOS, and web using .NET MAUI Hybrid and Blazor.',
+      'Developed modules covering outpatient/inpatient services, patient management, nursing, pharmacy, billing, and electronic medical records.',
+      'Implemented ASP.NET Core Web APIs with JWT authentication, role-based access control, and WebSocket real-time synchronization & record-locking.',
+      'Integrated OCR-based text extraction and digital handwriting for prescriptions, backed by PostgreSQL and SQL Server query optimization.'
+    ]
+  },
+  {
+    id: 'matchrizz',
+    type: 'REAL-TIME · SOCIAL PLATFORM',
+    name: 'Matchrizz – Real-Time Social & Dating Platform',
+    description: 'Real-time social and matching platform built with Blazor WebAssembly and ASP.NET Core, featuring live WebSocket messaging and Redis-backed sessions.',
+    tags: ['.NET 8', 'Blazor WebAssembly', 'ASP.NET Core', 'WebSockets', 'Redis', 'PostgreSQL'],
+    visual: 'match',
+    featured: false,
+    repoUrl: 'https://github.com/AdarshBaby2002',
+    imageUrls: [],
+    architecture: [
+      { layer: 'Frontend', tech: 'Blazor WebAssembly (Interactive SPA Client)' },
+      { layer: 'Backend', tech: 'ASP.NET Core (.NET 8) · REST APIs · WebSockets' },
+      { layer: 'Cache & Session', tech: 'Redis (Session Management & Fast Lookups)' },
+      { layer: 'Database', tech: 'PostgreSQL (Persistent User & Match Data)' }
+    ],
+    highlights: [
+      'Developed interactive client and API features for a real-time social and matching platform using Blazor WebAssembly and ASP.NET Core.',
+      'Implemented WebSocket-based real-time messaging and live notifications for instant user communication.',
+      'Integrated Redis for caching and session-management use cases to support application responsiveness.',
+      'Built secure RESTful API endpoints connected to PostgreSQL for persistent storage.'
     ]
   },
   {
@@ -477,12 +495,18 @@ const FALLBACK_PROJECTS = [
     tags: ['Android', 'Laravel', 'RESTful APIs', 'Push Notifications'],
     visual: 'burger',
     featured: false,
+    repoUrl: 'https://github.com/AdarshBaby2002',
     imageUrls: [],
+    architecture: [
+      { layer: 'Mobile Apps', tech: 'Android (Customer Ordering & Delivery Rider Apps)' },
+      { layer: 'Admin Panel', tech: 'Laravel Web Dashboard (Menus, Orders, Dispatch)' },
+      { layer: 'Integration', tech: 'RESTful APIs & Push Notifications' }
+    ],
     highlights: [
       'Developed Android applications for customers and delivery personnel, supported by a Laravel-based administration panel.',
-      'Implemented customer-facing ordering workflows including authentication, menu browsing, cart and online ordering.',
-      'Built administrative functionality for managing menus, orders, deliveries and customer information.',
-      'Integrated REST APIs, order tracking and push notifications to support communication between the applications and backend.'
+      'Implemented customer-facing ordering workflows including authentication, menu browsing, cart, and online ordering.',
+      'Built administrative functionality for managing menus, orders, deliveries, and customer information.',
+      'Integrated REST APIs, order tracking, and push notifications between mobile apps and backend.'
     ]
   }
 ];
@@ -490,14 +514,19 @@ const FALLBACK_PROJECTS = [
 const PROJECT_HIGHLIGHTS_BY_ID = Object.fromEntries(
   FALLBACK_PROJECTS.map(p => [p.id, p.highlights])
 );
+const PROJECT_ARCH_BY_ID = Object.fromEntries(
+  FALLBACK_PROJECTS.map(p => [p.id, p.architecture])
+);
 
 const modal = document.getElementById('project-modal');
 const modalType = document.getElementById('modal-type');
 const modalTitle = document.getElementById('modal-title');
 const modalDesc = document.getElementById('modal-desc');
 const modalGallery = document.getElementById('modal-gallery');
+const modalArch = document.getElementById('modal-arch');
 const modalHighlights = document.getElementById('modal-highlights');
 const modalTags = document.getElementById('modal-tags');
+const modalRepo = document.getElementById('modal-repo');
 
 const normalizeImages = project => {
   const name = project.name || project.title || 'Project image';
@@ -614,12 +643,33 @@ const openProjectModal = project => {
     }
   }
 
+  const arch = project.architecture || PROJECT_ARCH_BY_ID[project.id] || [];
+  if (modalArch) {
+    if (arch.length) {
+      modalArch.innerHTML = arch
+        .map(step => `<div class="modal-arch-step"><b>${step.layer}</b><span>${step.tech}</span></div>`)
+        .join('');
+      modalArch.hidden = false;
+    } else {
+      modalArch.innerHTML = '';
+      modalArch.hidden = true;
+    }
+  }
+
   const highlights = project.highlights || PROJECT_HIGHLIGHTS_BY_ID[project.id] || [];
   modalHighlights.innerHTML = highlights
     .map(item => `<div class="modal-highlight-item"><span>${item}</span></div>`)
     .join('');
   modalHighlights.style.display = highlights.length ? 'grid' : 'none';
   modalTags.innerHTML = (project.tags || []).map(tag => `<span>${tag}</span>`).join('');
+  if (modalRepo) {
+    if (project.repoUrl) {
+      modalRepo.href = project.repoUrl;
+      modalRepo.hidden = false;
+    } else {
+      modalRepo.hidden = true;
+    }
+  }
   modal.hidden = false;
   document.body.style.overflow = 'hidden';
 };
@@ -638,6 +688,112 @@ if (modal) {
     if (event.key === 'Escape') {
       if (lightbox && !lightbox.hidden) closeLightbox();
       else closeProjectModal();
+    }
+  });
+}
+
+/* Technical Architecture Switcher */
+const ARCH_BLUEPRINTS = {
+  erp: {
+    title: 'Multi-Tenant ERP & HRMS Workflow',
+    badge: 'C# · .NET · POSTGRESQL',
+    layers: [
+      { step: '01 // CLIENT', name: 'Blazor & .NET MAUI Hybrid', desc: 'Shared UI across Windows, Android, iOS, and web.', proto: 'REST / JSON' },
+      { step: '02 // API', name: 'ASP.NET Core Web API', desc: 'Tenant-scoped endpoints, JWT auth, and RBAC.', proto: 'EF CORE' },
+      { step: '03 // ORM', name: 'Entity Framework Core', desc: 'TenantId query filters & concurrency tokens.', proto: 'NPGSQL' },
+      { step: '04 // DATA', name: 'PostgreSQL', desc: 'Multi-company & multi-branch relational storage.', proto: '' }
+    ],
+    notes: ['Isolation: TenantId + RBAC', 'Modules: HRMS · Sales · Purchase · Inventory · E-Commerce']
+  },
+  ssbhms: {
+    title: 'Cross-Platform Hospital & OCR Architecture',
+    badge: 'MAUI HYBRID · JWT · SQL',
+    layers: [
+      { step: '01 // CLIENT', name: '.NET MAUI Hybrid & Blazor', desc: 'Unified OPD, pharmacy, billing, and EMR screens.', proto: 'HTTPS / WS' },
+      { step: '02 // API', name: 'ASP.NET Core Web API', desc: 'JWT + RBAC with WebSocket live record-locking.', proto: 'EF CORE' },
+      { step: '03 // SERVICES', name: 'OCR & Handwriting', desc: 'Text extraction for prescriptions and medical records.', proto: 'SQL / TCP' },
+      { step: '04 // DATA', name: 'PostgreSQL / SQL Server', desc: 'Query-optimized clinical and billing storage.', proto: '' }
+    ],
+    notes: ['Security: JWT + Role-Based Access', 'Concurrency: WebSocket Record-Locking']
+  },
+  matchrizz: {
+    title: 'Real-Time Messaging & Session Pipeline',
+    badge: '.NET 8 · WEBSOCKETS · REDIS',
+    layers: [
+      { step: '01 // CLIENT', name: 'Blazor WebAssembly', desc: 'Reactive SPA client with live chat and match updates.', proto: 'WS / REST' },
+      { step: '02 // API', name: 'ASP.NET Core (.NET 8)', desc: 'REST APIs paired with persistent real-time sockets.', proto: 'PUB / SUB' },
+      { step: '03 // CACHE', name: 'Redis', desc: 'Fast session management and presence caching.', proto: 'NPGSQL' },
+      { step: '04 // DATA', name: 'PostgreSQL', desc: 'Persistent user profiles, matches, and message history.', proto: '' }
+    ],
+    notes: ['Real-Time: WebSocket Live Messaging', 'Caching: Redis Session Management']
+  }
+};
+
+const archDiagram = document.getElementById('arch-diagram');
+const archTabs = document.querySelectorAll('.arch-tab');
+const renderArch = key => {
+  const data = ARCH_BLUEPRINTS[key];
+  if (!archDiagram || !data) return;
+  archDiagram.innerHTML = `
+    <div class="arch-meta">
+      <h3>${data.title}</h3>
+      <span>${data.badge}</span>
+    </div>
+    <div class="arch-flow">
+      ${data.layers
+        .map(
+          (layer, idx) => `
+        <div class="arch-node">
+          <div class="arch-node-step">${layer.step}</div>
+          <h4>${layer.name}</h4>
+          <p>${layer.desc}</p>
+        </div>${
+          idx < data.layers.length - 1
+            ? `<div class="arch-connector" aria-hidden="true"><span class="arch-connector-proto">${layer.proto}</span><span class="arch-connector-arrow">→</span></div>`
+            : ''
+        }`
+        )
+        .join('')}
+    </div>
+    <div class="arch-foot">
+      ${data.notes.map(n => `<span><b>✳</b> ${n}</span>`).join('')}
+    </div>
+  `;
+};
+
+if (archDiagram && archTabs.length) {
+  renderArch('erp');
+  archTabs.forEach(tab => {
+    tab.addEventListener('click', () => {
+      archTabs.forEach(t => {
+        t.classList.remove('is-active');
+        t.setAttribute('aria-selected', 'false');
+      });
+      tab.classList.add('is-active');
+      tab.setAttribute('aria-selected', 'true');
+      renderArch(tab.dataset.arch);
+    });
+  });
+}
+
+/* Contact Form Handler */
+const contactForm = document.getElementById('contact-form');
+const formStatus = document.getElementById('form-status');
+if (contactForm) {
+  contactForm.addEventListener('submit', event => {
+    event.preventDefault();
+    const formData = new FormData(contactForm);
+    const name = String(formData.get('name') || '').trim();
+    const email = String(formData.get('email') || '').trim();
+    const message = String(formData.get('message') || '').trim();
+    const subject = encodeURIComponent(`Portfolio Inquiry from ${name}`);
+    const body = encodeURIComponent(`Name: ${name}\nEmail: ${email}\n\n${message}`);
+    window.location.href = `mailto:adarshbaby200216@gmail.com?subject=${subject}&body=${body}`;
+    if (formStatus) {
+      formStatus.textContent = 'Opening email draft...';
+      setTimeout(() => {
+        formStatus.textContent = '';
+      }, 4000);
     }
   });
 }
