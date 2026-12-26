@@ -526,7 +526,6 @@ const modalGallery = document.getElementById('modal-gallery');
 const modalArch = document.getElementById('modal-arch');
 const modalHighlights = document.getElementById('modal-highlights');
 const modalTags = document.getElementById('modal-tags');
-const modalRepo = document.getElementById('modal-repo');
 
 const normalizeImages = project => {
   const name = project.name || project.title || 'Project image';
@@ -662,14 +661,6 @@ const openProjectModal = project => {
     .join('');
   modalHighlights.style.display = highlights.length ? 'grid' : 'none';
   modalTags.innerHTML = (project.tags || []).map(tag => `<span>${tag}</span>`).join('');
-  if (modalRepo) {
-    if (project.repoUrl) {
-      modalRepo.href = project.repoUrl;
-      modalRepo.hidden = false;
-    } else {
-      modalRepo.hidden = true;
-    }
-  }
   modal.hidden = false;
   document.body.style.overflow = 'hidden';
 };
