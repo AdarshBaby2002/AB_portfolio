@@ -767,24 +767,53 @@ if (archDiagram && archTabs.length) {
   });
 }
 
-/* Contact Form Handler */
+/* Contact Form Handler (FormSubmit AJAX + mailto fallback) */
 const contactForm = document.getElementById('contact-form');
 const formStatus = document.getElementById('form-status');
 if (contactForm) {
-  contactForm.addEventListener('submit', event => {
+  contactForm.addEventListener('submit', async event => {
     event.preventDefault();
+    const submitBtn = contactForm.querySelector('button[type="submit"]');
     const formData = new FormData(contactForm);
     const name = String(formData.get('name') || '').trim();
     const email = String(formData.get('email') || '').trim();
     const message = String(formData.get('message') || '').trim();
-    const subject = encodeURIComponent(`Portfolio Inquiry from ${name}`);
-    const body = encodeURIComponent(`Name: ${name}\nEmail: ${email}\n\n${message}`);
-    window.location.href = `mailto:adarshbaby200216@gmail.com?subject=${subject}&body=${body}`;
-    if (formStatus) {
-      formStatus.textContent = 'Opening email draft...';
+
+    if (submitBtn) submitBtn.disabled = true;
+    if (formStatus) formStatus.textContent = 'Sending...';
+
+    try {
+      const response = await fetch('https://formsubmit.co/ajax/adarshbaby200216@gmail.com', {
+        method: 'POST',
+        headers: {
+          'Content-Type': 'application/json',
+          Accept: 'application/json'
+        },
+        body: JSON.stringify({
+          name,
+          email,
+          message,
+          _subject: `Portfolio Inquiry from ${name}`,
+          _captcha: 'false'
+        })
+      });
+      const result = await response.json();
+      if (response.ok && (result.success === 'true' || result.success === true)) {
+        if (formStatus) formStatus.textContent = 'Message sent ✓';
+        contactForm.reset();
+      } else {
+        throw new Error(result.message || 'Could not send');
+      }
+    } catch {
+      const subject = encodeURIComponent(`Portfolio Inquiry from ${name}`);
+      const body = encodeURIComponent(`Name: ${name}\nEmail: ${email}\n\n${message}`);
+      window.location.href = `mailto:adarshbaby200216@gmail.com?subject=${subject}&body=${body}`;
+      if (formStatus) formStatus.textContent = 'Opened email app instead.';
+    } finally {
+      if (submitBtn) submitBtn.disabled = false;
       setTimeout(() => {
-        formStatus.textContent = '';
-      }, 4000);
+        if (formStatus) formStatus.textContent = '';
+      }, 5000);
     }
   });
 }

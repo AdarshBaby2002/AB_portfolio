@@ -2009,6 +2009,16 @@ body {
   border-color: var(--lime);
 }
 
+.contact-form-body input:-webkit-autofill,
+.contact-form-body input:-webkit-autofill:hover,
+.contact-form-body input:-webkit-autofill:focus,
+.contact-form-body textarea:-webkit-autofill {
+  -webkit-box-shadow: 0 0 0 1000px #0d0d0f inset;
+  -webkit-text-fill-color: var(--paper);
+  caret-color: var(--paper);
+  border-color: rgba(255, 255, 255, 0.2);
+}
+
 .contact-form-foot {
   display: flex;
   align-items: center;
